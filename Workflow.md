@@ -15,5 +15,5 @@ Each time the Google form is submitted, a corresponding issue ticket is submitte
 The tickets include both the JSON needed to create/edit a collection file and remarks about the request. Tickets can be assigned to iDigBio staff members for data validation and/or follow up with the requester. Once an issue has been validated, it can be marked with the "approved" label. 
 
 ## Preparing a new release for the Portal
-Every issue marked with the label "approved" should have a corresponding branch and pull request. These PR's will validate the collection file for JSON syntax, unique collection ID's, and metadata, using TravisCI, and can be merged once they have been confirmed as build passing. The correspond issue can then be marked as closed.
+Every issue marked with the label "approved" should have a corresponding branch and pull request. These PR's will validate the collection file for JSON syntax, unique collection ID's, and metadata; and can be merged once they have been confirmed as build passing. The correspond issue can then be marked as closed.
 
