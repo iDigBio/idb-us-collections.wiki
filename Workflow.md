@@ -12,8 +12,8 @@ Editing existing collections can be done by visiting the [collections list](http
 
 Each time the Google form is submitted, a corresponding issue ticket is submitted to this project: [https://github.com/iDigBio/idb-us-collections/issues](https://github.com/iDigBio/idb-us-collections/issues)    
 
-The tickets include both the JSON needed to create/edit a collection file and remarks about the request. Tickets can be assigned to iDigBio staff members for data validation and/or follow up with the requester. Once an issue has been validated, it can be marked with the "approved" label. 
+The tickets include both the JSON needed to create/edit a collection file and remarks about the request. Tickets can be assigned to iDigBio staff members for data validation and/or follow up with the requester. Once an issue has been validated, it should be marked with the "approved" label. 
 
 ## Preparing a new release for the Portal
-Every issue marked with the label "approved" should have a corresponding branch and pull request. These PR's will validate the collection file for JSON syntax, unique collection ID's, and metadata; and can be merged once they have been confirmed as build passing. The correspond issue can then be marked as closed.
+For every issue marked with the label "approved," staff should create a corresponding branch for the change and each branch+issue needs to be in a new PR by itself (targeting master). Every time a PR is created or a subsequent commit is made to the PR, [TravisCI](https://travis-ci.org/iDigBio/idb-us-collections) will pick up the change and build. This validates the collection file via tests for JSON syntax, unique collection IDs, and metadata.  Once confirmed as build passing, the PR can be merged. Staff should then mark the  corresponding issue as closed either manually or via git commit message for the merge.
 
